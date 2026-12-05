@@ -1,5 +1,5 @@
 context:
-  version: "9.0.0"
+  version: "9.1.0"
 
 package:
   name: capacitor-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@capacitor/cli/-/cli-${{ version }}.tgz
-  sha256: c3571a432aabd73afe33263f6c8de1b12c41d55f21135cdc761de84c2a4d7077
+  sha256: 1ef647651ed26dfa27061c924e6c46cf879485d2813f230105df9c681734a1c3
 
 build:
   number: 0
